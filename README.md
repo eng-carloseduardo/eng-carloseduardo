@@ -43,11 +43,6 @@ Desenvolvedor Fullstack focado em aplicações web escaláveis, tipagem forte e 
 ### Métricas do GitHub
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eng-carloseduardo&theme=transparent" alt="GitHub Stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eng-carloseduardo&theme=transparent" alt="Linguagens Mais Usadas" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=eng-carloseduardo&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=d1d5db&dates=9ca3af&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
 </p>
 
