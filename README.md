@@ -1,4 +1,3 @@
-
 <!-- Cabeçalho (Onda Preto/Branco) -->
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1f1f1f,100:ffffff&height=170&section=header&text=Carlos%20Eduardo&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Fullstack%20Developer&descAlignY=60&descSize=18" />
@@ -35,17 +34,17 @@ Desenvolvedor Fullstack focado em aplicações web escaláveis, tipagem forte e 
 
 ### Como Avaliar Meu Trabalho
 
-* **Organização e domínio:** Separação de responsabilidades, contratos claros e tratamento consistente de erros nos repositórios fixados.
-* **Qualidade:** Abordagem orientada a testes e especificações (**TDD/SDD**) para reduzir regressões.
-* **Execução:** Projetos prontos para subir localmente com documentação objetiva de setup.
+- **Organização e domínio:** Separação de responsabilidades, contratos claros e tratamento consistente de erros nos repositórios fixados.
+- **Qualidade:** Abordagem orientada a testes e especificações (**TDD/SDD**) para reduzir regressões.
+- **Execução:** Projetos prontos para subir localmente com documentação objetiva de setup.
 
 ---
 
 ### Métricas do GitHub
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=eng-carloseduardo&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=d1d5db&bg_color=000000" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eng-carloseduardo&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=d1d5db&bg_color=000000" alt="Linguagens Mais Usadas" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eng-carloseduardo&theme=transparent" alt="GitHub Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=eng-carloseduardo&theme=transparent" alt="Linguagens Mais Usadas" />
 </p>
 
 <p align="center">
